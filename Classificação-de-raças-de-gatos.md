@@ -2,6 +2,7 @@
 
 Reconhecedor de raça de gatos com Deep Learning
 
+
 **Contexto**
 
   Muitos donos de gatos não sabem ao certo a raça de seu gato de estimação, algumas vezes, o proprietário adquire um novo animal
@@ -12,7 +13,9 @@ Técnicas de Inteligência Artificial serão ser utilizadas para esta tarefa, al
 de um trabalho que despensará a despeza de uma consulta com o veterinario, podendo ser utilizado por qualquer pessoa com um celular
 na mão.
 
+
 **Trabalhos relacionados**
+
 Scikit-learn: Machine Learning in Python
 Autores: Fabian Pedregosa, Gael Varoquaux, Alexandre Gramfort, Vicent Michel, Bertrand Thirion, Oliver Grisel, Mathieu Blondel,
 Peter Prettenhofer, Ron Weiss, Vicent Dubourg, Jake Vanderplas, Alexandre Passos e David Cournapeau.
@@ -66,11 +69,13 @@ revestimento crespo mais recentemente estabelecida, originária de uma mutação
 
 
 **Dados**
+
 Para a coleta de dados para o treinamento da rede neural, foram selecionadas aproximadamente 100 imagens para cada um dos 10 neurônios 
 na camada de saída. Cada neurônio na cama de saída representa uma espécie de gato diferente, das quais são: Siames, Persa, Maine Coon, 
 Angora, Sphynx, Ragdoll, Ashera, American Shorthair, Exotico, SRD e outros.
 
 
 **Tecnologias**
+
 O script na linguagem python do link no github github.com/hardikvasa/google-images-download foi utilizado para o download dos dados 
 necessários para o treinamento e teste da rede neural.
