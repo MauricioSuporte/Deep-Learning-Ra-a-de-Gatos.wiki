@@ -1,7 +1,9 @@
 **Tema da aplicação**
+
 Reconhecedor de raça de gatos com Deep Learning
 
 **Contexto**
+
   Muitos donos de gatos não sabem ao certo a raça de seu gato de estimação, algumas vezes, o proprietário adquire um novo animal
 para o seu lar com base apenas em fotos enviadas por aplicativos de mensagens ou redes sociais. A incerteza em relação a raça do
 felino pode provocar diversas confusões futuras devido a falta de conhecimento.
