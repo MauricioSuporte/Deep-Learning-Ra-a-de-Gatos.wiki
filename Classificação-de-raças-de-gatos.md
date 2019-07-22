@@ -76,4 +76,4 @@ Angora, Sphynx, Ragdoll, Ashera, American Shorthair, Exotico, SRD e outros.
 
 **Tecnologias**
 
-O script na linguagem python do link no github github.com/hardikvasa/google-images-download foi utilizado para o download dos dadosnecessários para o treinamento e teste da rede neural.
+O script na linguagem python do link no github github.com/hardikvasa/google-images-download foi utilizado para o download do banco de dados necessários para o treinamento e teste da rede neural.
