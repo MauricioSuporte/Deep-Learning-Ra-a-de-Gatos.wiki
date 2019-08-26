@@ -70,6 +70,7 @@ revestimento crespo mais recentemente estabelecida, originária de uma mutação
 **Dados**
 
   Inicialmente, para a coleta de dados para o treinamento da rede neural, foram selecionadas aproximadamente 70 das 100 imagens baixadas para cada um dos 10 neurônios na camada de saída. Cada neurônio na cama de saída representa uma espécie de gato diferente, das quais são: Siames, Persa, Maine Coon, Angora, Sphynx, Ragdoll, Ashera, American Shorthair, Exotico, SRD e outros.
+  Posteriormente, outras 2.000 imagens separadas em Abyssinian, Bengal, Birman, Bombay, British Shorthair, Egyptian Mau, Russian Blue e Sphynx foram baixadas do banco de dados de raça de gatos do kaggle e juntando com a base de dados anterior, 80% da imagens foram separas como treinante e 20% para teste.
 
 
 **Tecnologias**
