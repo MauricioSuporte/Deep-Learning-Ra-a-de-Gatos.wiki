@@ -8,8 +8,8 @@ Reconhecedor de raça de gatos com Deep Learning.
 para o seu lar com base apenas em fotos enviadas por aplicativos de mensagens ou redes sociais. A incerteza em relação a raça do
 felino pode provocar diversas confusões futuras devido a falta de conhecimento.
   Neste relatório será apresentado uma aplicação de Deep Learning para detectar a raça do gato de estimação com base em uma foto.
-Técnicas de Inteligência Artificial serão ser utilizadas para esta tarefa, além de serem úteis para detectar padrões e automatização
-de um trabalho que despensará a despeza de uma consulta com o veterinario, podendo ser utilizado por qualquer pessoa com um celular
+Técnicas de Inteligência Artificial serão utilizadas para esta tarefa, além de serem úteis para detectar padrões e automatização
+de um trabalho que dispensará a despesa de uma consulta com o veterinário, podendo ser utilizado por qualquer pessoa com um celular
 na mão.
 
 
@@ -69,9 +69,20 @@ revestimento crespo mais recentemente estabelecida, originária de uma mutação
 
 **Dados**
 
-Para a coleta de dados para o treinamento da rede neural, foram selecionadas aproximadamente 70 das 100 imagens baixadas para cada um dos 10 neurônios na camada de saída. Cada neurônio na cama de saída representa uma espécie de gato diferente, das quais são: Siames, Persa, Maine Coon, Angora, Sphynx, Ragdoll, Ashera, American Shorthair, Exotico, SRD e outros.
+  Inicialmente, para a coleta de dados para o treinamento da rede neural, foram selecionadas aproximadamente 70 das 100 imagens baixadas para cada um dos 10 neurônios na camada de saída. Cada neurônio na cama de saída representa uma espécie de gato diferente, das quais são: Siames, Persa, Maine Coon, Angora, Sphynx, Ragdoll, Ashera, American Shorthair, Exotico, SRD e outros.
 
 
 **Tecnologias**
 
-O script na linguagem python do link no github github.com/hardikvasa/google-images-download foi utilizado para o download do banco de dados necessários para o treinamento e teste da rede neural.
+  O script na linguagem python do link no github github.com/hardikvasa/google-images-download foi utilizado para o download do banco de dados necessários para o treinamento e teste da rede neural.
+
+
+**Setup do experimento**
+
+  Para o treinamento da rede foi utilizado o site colab.research.google.com, disponibilizando uma máquina virtual de 13GB e 360GB de armazenamento, possibilidade de utilizar uma GPU da própria google para acelerar o processo de treinamento da rede neural.
+
+
+**Resultados**
+
+  Na primeira rede, com treinamento de 10 raças de gatos com aproximadamente 50 imagens para treinamento e 20 para teste, houve uma precisão na detecção da foto em 40%. Este treinamento foi realizado com imagens de 150 x 150 pixels, e aplicando data Augmentation. A rede consistia de 4 camadas convolucionais de 80 neurônios (5, 5) e ativação relu, cada uma delas seguidas por uma camada MaxPooling (2, 2), seguida por uma camada flatten, Densa e uma camada densa final com 10 neurônios para representar cada raça de gato.
+  Outra tentativa, foi aumentando a base de dados existente, com outra encontrada no Kaggle com 2.000 imagens divididas em 12 classes, utilizando a rede anterior, foi possível obter uma precisão de 62%. Para uma melhor aplicação da rede, as 3 classes com mais fotos, foram juntadas em uma mesma pasta com o nome "Outros", para que seja possível a rede aprender a a classificar outras raças de gatos que não se encontram no banco de dados treinado pela rede.
